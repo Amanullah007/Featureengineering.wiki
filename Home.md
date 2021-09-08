@@ -769,9 +769,9 @@ _Output :_
 
 ![](https://github.com/divyageethanjali/FeatureEngineering/blob/main/ICE%201/Images/33.PNG)
 ## Team Members
-
+    
+   - Amanullah Shareef
    - Soumya Bhandari
    - Divya Geethanjali
-   - Amanullah Shareef
-   - Syed Araib Karim
    - Shabab al gamdi
+   - Syed Araib Karim
